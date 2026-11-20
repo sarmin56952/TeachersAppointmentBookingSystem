@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane alignment="TOP_CENTER" prefHeight="660.0" prefWidth="800.0" style="-fx-background-color: #E6F9EE;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.universityappointmentsystem.appointment_request_controller">
+   <children>
+      <Label text="SEND CONSULTATION REQUEST" textFill="#8331bd">
+         <font>
+            <Font name="System Bold" size="27.0" />
+         </font>
+         <StackPane.margin>
+            <Insets top="50.0" />
+         </StackPane.margin>
+      </Label>
+      <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="100.0" prefWidth="600.0">
+         <StackPane.margin>
+            <Insets top="140.0" />
+         </StackPane.margin>
+         <children>
+            <ComboBox fx:id="departmentComboBox" prefHeight="60.0" prefWidth="200.0" promptText="Select Department" style="-fx-border-color: #130f40; -fx-border-width: 5px; -fx-border-radius: 10px; -fx-background-radius: 10px;">
+               <HBox.margin>
+                  <Insets left="100.0" />
+               </HBox.margin>
+            </ComboBox>
+            <ComboBox fx:id="teacherComboBox" prefHeight="60.0" prefWidth="200.0" promptText="Select Teacher" style="-fx-border-color: #130f40; -fx-border-width: 5px; -fx-border-radius: 10px; -fx-background-radius: 10px;">
+               <HBox.margin>
+                  <Insets left="40.0" />
+               </HBox.margin>
+            </ComboBox>
+         </children>
+      </HBox>
+      <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="100.0" prefWidth="600.0">
+         <StackPane.margin>
+            <Insets top="240.0" />
+         </StackPane.margin>
+         <children>
+            <ComboBox fx:id="levelComboBox" prefHeight="60.0" prefWidth="200.0" promptText="Select Lavel of Student" style="-fx-border-color: #130f40; -fx-border-width: 5px; -fx-border-radius: 10px; -fx-background-radius: 10px;">
+               <HBox.margin>
+                  <Insets left="100.0" />
+               </HBox.margin>
+            </ComboBox>
+            <ComboBox fx:id="semesterComboBox" prefHeight="60.0" prefWidth="200.0" promptText=" Select Semester of Student" style="-fx-border-color: #130f40; -fx-border-width: 5px; -fx-background-radius: 10px; -fx-border-radius: 10px;">
+               <HBox.margin>
+                  <Insets left="40.0" />
+               </HBox.margin>
+            </ComboBox>
+         </children>
+      </HBox>
+      <VBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="200.0" prefWidth="600.0">
+         <StackPane.margin>
+            <Insets top="340.0" />
+         </StackPane.margin>
+         <children>
+            <Label prefHeight="32.0" prefWidth="107.0" text="Reason" textFill="#5f0a65">
+               <VBox.margin>
+                  <Insets left="90.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Label>
+            <TextArea prefHeight="148.0" prefWidth="425.0" promptText="Write your reason for consultation here" style="-fx-border-color: #30336b; -fx-border-width: 5px; -fx-border-radius: 10px; -fx-background-radius: 10px;">
+               <VBox.margin>
+                  <Insets left="90.0" right="70.0" top="10.0" />
+               </VBox.margin>
+            </TextArea>
+         </children>
+      </VBox>
+      <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="100.0" prefWidth="600.0">
+         <StackPane.margin>
+            <Insets bottom="10.0" top="540.0" />
+         </StackPane.margin>
+         <children>
+            <Button mnemonicParsing="false" onAction="#handleBack" prefHeight="47.0" prefWidth="140.0" style="-fx-background-color: #30336b; -fx-background-radius: 10px;" text="Back" textFill="WHITE">
+               <HBox.margin>
+                  <Insets left="90.0" top="10.0" />
+               </HBox.margin>
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#sendRequest" prefHeight="46.0" prefWidth="131.0" style="-fx-background-color: #30336b; -fx-background-radius: 10px;" text="Send Request" textFill="WHITE">
+               <HBox.margin>
+                  <Insets left="170.0" top="10.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</StackPane>
