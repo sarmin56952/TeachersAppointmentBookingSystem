@@ -73,9 +73,8 @@ public class Sign_up_page {
         {
             showAlert(Alert.AlertType.ERROR,"Error","Please fill up your input filed");
         }
-        else if(!name.matches("[a-zA-Z\\s]+")) {
-            showAlert(Alert.AlertType.ERROR, "Error", "please provide a correct name");
-
+        else if (name.trim().isEmpty() || !name.matches("[a-zA-Z][a-zA-Z.\\s'-]*")) {
+            showAlert(Alert.AlertType.ERROR, "Error", "Please provide a correct name");
         }
         else if(!email.contains("@gmail.com")){
             showAlert(Alert.AlertType.ERROR,"Error","Please provide a correct email");
@@ -107,7 +106,7 @@ public class Sign_up_page {
 
         try {
             FXMLLoader fxmlLoader=new FXMLLoader(getClass().getResource("practice_login1.fxml"));
-            Scene loginscene=new Scene(fxmlLoader.load(),800,600);
+            Scene loginscene=new Scene(fxmlLoader.load(),1260,650);
             Stage window=(Stage)((Node) event.getSource()).getScene().getWindow();
             window.setScene(loginscene);
             window.setTitle("log in page");

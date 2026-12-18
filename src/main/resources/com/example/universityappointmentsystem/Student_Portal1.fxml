@@ -12,7 +12,7 @@
 
 <AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.universityappointmentsystem.Student_Portal_Controller">
    <children>
-      <VBox alignment="CENTER" layoutX="-2.0" layoutY="9.0" prefWidth="600.0" style="-fx-border-color: #a29bfe; -fx-border-width: 10px; -fx-background-image: url('@background.png');" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+      <VBox alignment="CENTER" layoutX="-2.0" layoutY="9.0" prefWidth="600.0" style="-fx-border-width: 10px; -fx-background-image: url('@background.png');" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
             <HBox alignment="CENTER" maxWidth="600.0" prefHeight="58.0" prefWidth="600.0" style="-fx-background-color: #d4ebfc;">
                <children>

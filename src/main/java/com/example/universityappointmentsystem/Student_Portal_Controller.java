@@ -90,7 +90,7 @@ public class Student_Portal_Controller {
     {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("practice_login1.fxml"));
-            Scene loginscene = new Scene(fxmlLoader.load(), 800, 600);
+            Scene loginscene = new Scene(fxmlLoader.load(), 1260, 650);
             Stage window = (Stage)((Node) event.getSource()).getScene().getWindow();
             window.setScene(loginscene);
             window.setTitle("log in page");

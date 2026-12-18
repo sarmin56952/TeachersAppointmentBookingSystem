@@ -83,7 +83,7 @@ public class Login_Page {
                     controller.setStudentData(studentName);
 
 
-                    Scene login = new Scene(root, 800, 600);
+                    Scene login = new Scene(root, 1260, 650);
                     Stage window = (Stage) ((Node) event.getSource()).getScene().getWindow();
                     window.setScene(login);
                     window.setTitle("Student Portal");
@@ -105,7 +105,7 @@ public class Login_Page {
                         teacherName = "Teacher";
                     }
                     controller.teacherSetData(teacherName);
-                    Scene login = new Scene(root, 800, 600);
+                    Scene login = new Scene(root, 1260, 650);
                     Stage window = (Stage) ((Node) event.getSource()).getScene().getWindow();
                     window.setScene(login);
                     window.setTitle("Teacher Dashboard");
@@ -127,7 +127,7 @@ public class Login_Page {
 
         try {
             FXMLLoader fxmlLoader=new FXMLLoader(getClass().getResource("practice_sign_up1.fxml"));
-            Scene signup=new Scene(fxmlLoader.load(),800,650);
+            Scene signup=new Scene(fxmlLoader.load(),1260,650);
 
             Stage window=(Stage)((Node) event.getSource()).getScene().getWindow();
             window.setScene(signup);

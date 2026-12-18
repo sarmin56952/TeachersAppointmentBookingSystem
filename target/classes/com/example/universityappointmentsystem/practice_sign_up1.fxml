@@ -10,9 +10,9 @@
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<StackPane style="-fx-background-color: #E6F9EE;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.universityappointmentsystem.Sign_up_page">
+<StackPane style="-fx-background-color: #001F51;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.universityappointmentsystem.Sign_up_page">
    <children>
-      <AnchorPane maxHeight="700.0" maxWidth="600.0" minHeight="700.0" minWidth="600.0" prefHeight="700.0" prefWidth="600.0" style="-fx-background-color: #E6F9EE;">
+      <AnchorPane maxHeight="700.0" maxWidth="600.0" minHeight="700.0" minWidth="600.0" prefHeight="700.0" prefWidth="600.0" style="-fx-background-color: #001F51;">
          <children>
             <Label layoutX="170.0" layoutY="75.0" text="Teachers Appointment System" textFill="#cb22ce">
                <font>
@@ -20,28 +20,26 @@
                </font>
             </Label>
 
-            <Label layoutX="110.0" layoutY="242.0" prefHeight="17.0" prefWidth="69.0" text="Name:" />
-            <TextField fx:id="nameField" layoutX="110.0" layoutY="267.0" prefHeight="35.0" prefWidth="350.0" promptText="Enter your full Name" style="-fx-background-color: white; -fx-border-color: #a29bfe; -fx-border-width: 5px;" />
+            <Label layoutX="110.0" layoutY="242.0" prefHeight="17.0" prefWidth="69.0" text="Name:" textFill="WHITE" />
+            <TextField fx:id="nameField" layoutX="110.0" layoutY="267.0" opacity="0.75" prefHeight="35.0" prefWidth="350.0" promptText="Enter your full Name" style="-fx-background-color: white; -fx-border-color: #a29bfe;" />
 
-            <Label layoutX="115.0" layoutY="321.0" text="Email" />
-            <TextField fx:id="emailField" layoutX="110.0" layoutY="339.0" prefHeight="35.0" prefWidth="350.0" promptText="Enter Your email" style="-fx-background-color: white; -fx-border-color: #a29bfe; -fx-border-width: 5px;" />
+            <Label layoutX="115.0" layoutY="321.0" text="Email" textFill="WHITE" />
+            <TextField fx:id="emailField" layoutX="110.0" layoutY="339.0" opacity="0.75" prefHeight="35.0" prefWidth="350.0" promptText="Enter Your email" style="-fx-background-color: white; -fx-border-color: #a29bfe;" />
 
-            <Label layoutX="115.0" layoutY="386.0" text="Password" />
-            <PasswordField fx:id="passwordField" layoutX="110.0" layoutY="414.0" prefHeight="35.0" prefWidth="350.0" promptText="Enter strong Password" style="-fx-background-color: white; -fx-border-color: #a29bfe; -fx-border-width: 5px;" />
+            <Label layoutX="115.0" layoutY="386.0" text="Password" textFill="#f2f2f2" />
+            <PasswordField fx:id="passwordField" layoutX="110.0" layoutY="414.0" opacity="0.75" prefHeight="35.0" prefWidth="350.0" promptText="Enter strong Password" style="-fx-background-color: white; -fx-border-color: #a29bfe;" />
 
-            <Label layoutX="110.0" layoutY="458.0" text="Confirm Password" />
-            <PasswordField fx:id="confirmpasswordField" layoutX="110.0" layoutY="485.0" prefHeight="35.0" prefWidth="350.0" promptText="Enter Confirm Password" style="-fx-background-color: white; -fx-border-color: #a29bfe; -fx-border-width: 5px;" />
+            <Label layoutX="110.0" layoutY="458.0" text="Confirm Password" textFill="#efefef" />
+            <PasswordField fx:id="confirmpasswordField" layoutX="110.0" layoutY="485.0" opacity="0.75" prefHeight="35.0" prefWidth="350.0" promptText="Enter Confirm Password" style="-fx-background-color: white; -fx-border-color: #a29bfe;" />
 
-            <Button layoutX="110.0" layoutY="546.0" mnemonicParsing="false" onAction="#handleSignup" prefHeight="35.0" prefWidth="350.0" style="-fx-background-color: #e01ccf;" text="Sign up here" textFill="WHITE" />
-
-            <Label layoutX="145.0" layoutY="619.0" text="Already have an account?" />
-            <Button layoutX="319.0" layoutY="606.0" mnemonicParsing="false" onAction="#handleLogin" prefHeight="43.0" prefWidth="96.0" style="-fx-background-color: #e01ccf;" text="Login here" textFill="#ededed" />
+            <Button layoutX="111.0" layoutY="564.0" mnemonicParsing="false" onAction="#handleSignup" prefHeight="40.0" prefWidth="135.0" style="-fx-background-color: #e01ccf; -fx-cursor: hand;" text="Sign up here" textFill="WHITE" />
+            <Button layoutX="325.0" layoutY="564.0" mnemonicParsing="false" onAction="#handleLogin" prefHeight="40.0" prefWidth="135.0" style="-fx-background-color: #e01ccf; -fx-cursor: hand;" text="Login here" textFill="#ededed" />
 
             <fx:define>
                <ToggleGroup fx:id="toggleGroup" />
             </fx:define>
 
-            <ToggleButton fx:id="studentToggleButton" layoutX="172.0" layoutY="134.0" mnemonicParsing="false" onAction="#togglebutton" prefHeight="100.0" prefWidth="100.0" style="-fx-background-color: #34495e;" text="Student" textFill="#fffdfd">
+            <ToggleButton fx:id="studentToggleButton" layoutX="165.0" layoutY="119.0" mnemonicParsing="false" onAction="#togglebutton" prefHeight="100.0" prefWidth="100.0" style="-fx-background-color: #34495e; -fx-cursor: hand;" text="Student" textFill="#fffdfd">
                <font>
                   <Font size="15.0" />
                </font>
@@ -50,7 +48,7 @@
                </toggleGroup>
             </ToggleButton>
 
-            <ToggleButton fx:id="teachertoggleButton" layoutX="317.0" layoutY="134.0" mnemonicParsing="false" onAction="#togglebutton" prefHeight="100.0" prefWidth="100.0" style="-fx-background-color: #34495e;" text="Teachers" textFill="#fffdfd">
+            <ToggleButton fx:id="teachertoggleButton" layoutX="325.0" layoutY="119.0" mnemonicParsing="false" onAction="#togglebutton" prefHeight="100.0" prefWidth="100.0" style="-fx-background-color: #34495e; -fx-cursor: hand;" text="Teachers" textFill="#fffdfd">
                <font>
                   <Font size="15.0" />
                </font>
